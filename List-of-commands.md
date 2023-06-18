@@ -4,7 +4,7 @@ _<>_ = argument
 _()_ = boolean
 _//_ = hint
  ### GET -> gets value or name based on first argument and path
-  - Syntax: "GET <arg1=(name or value)> '<path>'"
+  - Syntax: "GET <arg1=(name or value or json)> '<path>'"
   - Example: "GET value 'database/document/field'" -> gets value from field: "field"
   - Aliases: GET, FETCH, GRAB
 ***
